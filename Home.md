@@ -1,4 +1,4 @@
-# v2rock
+# v2rock [ EN | [[中文|Home_cn]]]
 
 ### We are in the process of creating/updating this wiki
 
