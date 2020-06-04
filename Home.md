@@ -1,16 +1,16 @@
-# v2rock [ EN | [[中文|Home_cn]]]
+# V2Rock [ EN | [[中文|Home_cn]]]
 
 ### We are in the process of creating/updating this wiki
 
 You are more than welcome to edit/add to the wiki, but PLEASE DO NOT DELETE any pages or sidebars without asking if they are needed, also please don't base the WIKI on your individual issues.
 
-## Why v2rock
+## Why V2Rock
 
-v2rock is an open-source GUI client to manage v2ray connections. It is based on [v2ray-core](https://www.v2fly.org/) and adds a nice and easy to use GUI on top of it, written in Qt5. Comparing to other Linux GUI tools for v2ray, v2rock is much smaller in size and occupys less system's resources.
+V2Rock is an open-source GUI client to manage v2ray connections. It is based on [v2ray-core](https://www.v2fly.org/) and adds a nice and easy to use GUI on top of it, written in Qt5. Comparing to other Linux GUI tools for v2ray, V2Rock is much smaller in size and occupies less system's resources.
 
 ## Installation Prerequisites
 
-Prebuild packages are  availabe for following Distros:  
+Prebuild packages are available for following Distros:  
 
 * Ubuntu 20.04 Focal
 * Ubuntu 18.04 Bionic
@@ -22,7 +22,7 @@ Before installing v2rock, please make sure [v2ray-core](https://www.v2fly.org/) 
 
 ## How To Install
 
-Prebuilt packages can be found at [releases](https://github.com/IOsetting/v2rock/releases), all packages are in deb format, download the corresponding package to your system.  
+Prebuild packages can be found at [releases](https://github.com/IOsetting/v2rock/releases), all packages are in deb format, download the corresponding package to your system.  
 Then in console, run
 ```shell
 sudo dpkg -i /path/to/v2rock_x.x.x-x_xxxxx_xxxxx.deb
@@ -56,7 +56,3 @@ cd v2rock
 qmake && make -j4
 ```
 v2rock binary will be generated under v2rock/v2rock.
-
-
-
-
