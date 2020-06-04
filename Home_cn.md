@@ -1,8 +1,8 @@
-# v2rock
+# V2Rock [ [[EN|Home]] | 中文 ]
 
-## 为什么使用 v2rock
+## 欢迎使用
 
-v2rock是一个开源的v2ray图形界面客户端, 代码基于Qt5, 在 [v2ray-core](https://www.v2fly.org/) 的基础上增加了易于使用的界面. 相比较于其他的Linux GUI客户端, v2rock配置简单易用, 尺寸极小, 占用资源更少.
+V2Rock是一个开源的v2ray图形界面客户端, 代码基于Qt5, 在 [v2ray-core](https://www.v2fly.org/) 的基础上增加了易于使用的界面. 相比较于其他的Linux GUI客户端, V2Rock使用纯C++开发, 配置简单, 尺寸小, 占用资源少.
 
 ## 环境要求
 
